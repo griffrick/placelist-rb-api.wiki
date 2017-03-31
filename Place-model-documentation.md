@@ -47,3 +47,6 @@ GET: returns all Place objects that have fields that are currently null [(exampl
 
 ### Update to /places/:id
 GET: return all Placelists, Blurbs and Tags associated with a single place as well as all current Place data
+
+### places/:id/users
+GET: return all Users who have saved the particular place
