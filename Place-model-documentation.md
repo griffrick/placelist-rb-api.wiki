@@ -28,20 +28,20 @@ _(This may eventually be a One-to-Many relationship with a City object)_
 
 # Place API endpoints
 
-## places/
+### places/
 
 GET: returns all global Place objects 
 POST: adds a new Place object
 
-## places/:id
+### places/:id
 
 GET: returns a Place object [(example)](http://placelist.pythonanywhere.com/places/42/)
 POST: updates a Place object
 
-### Requested additions to Place API
+## Requested additions to Place API
 
-## places/pending
+### places/pending
 GET: returns all Place objects that have fields that are currently null [(example)](http://placelist.pythonanywhere.com/places/pending/)
 
-## Update to /places/:id
+### Update to /places/:id
 GET: return all Placelists, Blurbs and Tags associated with a single place as well as all current Place data
