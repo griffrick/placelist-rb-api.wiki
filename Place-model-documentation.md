@@ -32,7 +32,7 @@ _(This may eventually be a One-to-Many relationship with a City object)_
 
 GET: returns all global Place objects 
 
-POST: adds a new Place object
+POST: adds a new Place object, if no Place exists with that name and location. **If this place already exists in DB, treat this as a PUT request**
 
 ### places/:id
 
