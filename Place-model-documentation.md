@@ -31,11 +31,13 @@ _(This may eventually be a One-to-Many relationship with a City object)_
 ### places/
 
 GET: returns all global Place objects 
+
 POST: adds a new Place object
 
 ### places/:id
 
 GET: returns a Place object [(example)](http://placelist.pythonanywhere.com/places/42/)
+
 POST: updates a Place object
 
 ## Requested additions to Place API
